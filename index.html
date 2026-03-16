@@ -13,20 +13,17 @@
             --white: #ffffff;
             --gray: #f5f5f5;
         }
-
         * { box-sizing: border-box; margin: 0; padding: 0; }
-
         body {
             font-family: 'Space Grotesk', sans-serif;
             background: var(--black);
             color: var(--white);
             line-height: 1.6;
         }
-
         /* Hero Section */
         .hero {
             min-height: 100vh;
-            background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5)), 
+            background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5)),
                         linear-gradient(45deg, var(--pink) 0%, transparent 50%),
                         linear-gradient(-45deg, var(--pink) 0%, transparent 50%),
                         var(--black);
@@ -39,7 +36,6 @@
             position: relative;
             overflow: hidden;
         }
-
         .hero::before,
         .hero::after {
             content: '';
@@ -49,22 +45,18 @@
             background: var(--pink);
             transform: rotate(-45deg);
         }
-
         .hero::before { top: -100px; left: -100px; }
         .hero::after { bottom: -100px; right: -100px; }
-
         .hero-content {
             position: relative;
             z-index: 1;
         }
-
         .hero h1 {
             font-size: 1.5rem;
             font-weight: 400;
             letter-spacing: 0.2em;
             margin-bottom: 0.5rem;
         }
-
         .hero .logo {
             font-size: 5rem;
             font-weight: 800;
@@ -72,23 +64,19 @@
             margin-bottom: 2rem;
             letter-spacing: -0.02em;
         }
-
         .hero .logo span {
             display: block;
         }
-
         .hero .date {
             font-size: 3rem;
             font-weight: 700;
             margin-bottom: 0.5rem;
         }
-
         .hero .event-type {
             font-size: 2rem;
             color: var(--pink);
             margin-bottom: 2rem;
         }
-
         .btn {
             display: inline-block;
             padding: 1rem 3rem;
@@ -100,16 +88,13 @@
             border-radius: 50px;
             transition: all 0.3s ease;
         }
-
         .btn:hover {
             transform: scale(1.05);
             box-shadow: 0 10px 30px rgba(255, 0, 255, 0.3);
         }
-
         .btn-yellow {
             background: var(--yellow);
         }
-
         .partners {
             margin-top: 3rem;
             display: flex;
@@ -121,7 +106,6 @@
             border-radius: 12px;
             border: 1px solid rgba(255,255,255,0.1);
         }
-
         .partners span {
             font-size: 0.85rem;
             letter-spacing: 0.3em;
@@ -129,27 +113,23 @@
             color: var(--yellow);
             font-weight: 700;
         }
-
         .partners .logos {
             font-weight: 700;
             font-size: 1.2rem;
             color: var(--white);
             letter-spacing: 0.02em;
         }
-
         /* Info Strip */
         .info-strip {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             background: var(--black);
         }
-
         .info-item {
             padding: 3rem 2rem;
             text-align: center;
             position: relative;
         }
-
         .info-item::before {
             content: '';
             position: absolute;
@@ -161,11 +141,9 @@
             background-position: center;
             opacity: 0.4;
         }
-
         .info-item:nth-child(1)::before {
             background: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.8));
         }
-
         .info-item .icon {
             font-size: 2.5rem;
             color: var(--yellow);
@@ -173,89 +151,74 @@
             position: relative;
             z-index: 1;
         }
-
         .info-item h3 {
             font-size: 1.1rem;
             position: relative;
             z-index: 1;
         }
-
         .info-item p {
             font-size: 0.9rem;
             color: rgba(255,255,255,0.8);
             position: relative;
             z-index: 1;
         }
-
         /* Section Styles */
         section {
             padding: 5rem 2rem;
         }
-
         .container {
             max-width: 900px;
             margin: 0 auto;
         }
-
         .section-title {
             font-size: 2.5rem;
             font-weight: 800;
             text-align: center;
             margin-bottom: 2rem;
         }
-
         /* About Section */
         .about {
             background: var(--black);
             text-align: center;
         }
-
         .about .wharf-logo {
             font-size: 4rem;
             font-weight: 800;
             color: var(--yellow);
             margin-bottom: 2rem;
         }
-
         .about p {
             font-size: 1.1rem;
             margin-bottom: 1.5rem;
             color: rgba(255,255,255,0.9);
         }
-
         .about .highlight {
             color: var(--yellow);
             font-weight: 600;
         }
-
         .about .highlight-pink {
             color: var(--pink);
             font-weight: 600;
         }
-
         /* Why Section */
         .why {
             background: var(--white);
             color: var(--black);
         }
-
         .why .section-title {
             color: var(--black);
         }
-
         .why-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 2rem;
             margin-top: 3rem;
         }
-
         .why-card {
             padding: 2rem;
             border: 2px solid var(--black);
             border-radius: 8px;
         }
-
         .why-card h3 {
             font-size: 1.2rem;
             font-weight: 700;
@@ -264,7 +227,6 @@
             align-items: center;
             gap: 0.5rem;
         }
-
         .why-card h3 .num {
             background: var(--black);
             color: var(--white);
@@ -276,24 +238,20 @@
             justify-content: center;
             font-size: 0.9rem;
         }
-
         .why-card p {
             font-size: 0.95rem;
             color: #444;
             line-height: 1.7;
         }
-
         /* What to Expect */
         .expect {
             background: var(--black);
         }
-
         .expect-list {
             display: grid;
             gap: 1rem;
             margin: 2rem 0;
         }
-
         .expect-item {
             display: flex;
             align-items: center;
@@ -303,22 +261,18 @@
             border-radius: 8px;
             border-left: 4px solid var(--yellow);
         }
-
         .expect-item .check {
             color: var(--yellow);
             font-size: 1.5rem;
         }
-
         /* Pricing */
         .pricing {
             background: var(--gray);
             color: var(--black);
         }
-
         .pricing .section-title {
             color: var(--black);
         }
-
         .pricing-table {
             width: 100%;
             border-collapse: collapse;
@@ -328,7 +282,6 @@
             overflow: hidden;
             box-shadow: 0 4px 20px rgba(0,0,0,0.1);
         }
-
         .pricing-table th {
             background: var(--black);
             color: var(--white);
@@ -336,31 +289,25 @@
             text-align: left;
             font-weight: 600;
         }
-
         .pricing-table th:last-child {
             background: var(--yellow);
             color: var(--black);
         }
-
         .pricing-table td {
             padding: 1rem 1.2rem;
             border-bottom: 1px solid #eee;
         }
-
         .pricing-table tr:last-child td {
             border-bottom: none;
         }
-
         .pricing-table tr:hover td {
             background: rgba(230, 255, 0, 0.1);
         }
-
         .pricing-note {
             text-align: center;
             color: #666;
             margin-bottom: 2rem;
         }
-
         .benefits-box {
             background: var(--yellow);
             padding: 2rem;
@@ -368,27 +315,22 @@
             text-align: center;
             margin-top: 2rem;
         }
-
         .benefits-box h3 {
             font-size: 1.5rem;
             font-weight: 800;
             margin-bottom: 1rem;
         }
-
         .benefits-box p {
             color: #333;
         }
-
         /* FAQ */
         .faq {
             background: var(--gray);
             color: var(--black);
         }
-
         .faq .section-title {
             color: var(--black);
         }
-
         .faq-item {
             background: var(--white);
             padding: 1.5rem;
@@ -396,32 +338,27 @@
             border-radius: 8px;
             border-left: 4px solid var(--pink);
         }
-
         .faq-item h3 {
             color: var(--pink);
             font-size: 1.1rem;
             margin-bottom: 0.5rem;
         }
-
         .faq-item p {
             color: #444;
             font-size: 0.95rem;
         }
-
         /* CTA */
         .cta {
             background: linear-gradient(135deg, var(--black), #1a1a1a);
             text-align: center;
             padding: 5rem 2rem;
         }
-
         .cta .wharf-logo {
             font-size: 5rem;
             font-weight: 800;
             color: var(--yellow);
             margin-bottom: 2rem;
         }
-
         .cta .partners-footer {
             margin-top: 3rem;
             padding: 2rem;
@@ -429,7 +366,6 @@
             border-radius: 12px;
             border: 1px solid rgba(255,255,255,0.1);
         }
-
         .cta .partners-footer span {
             font-size: 0.85rem;
             letter-spacing: 0.3em;
@@ -437,14 +373,12 @@
             color: var(--yellow);
             font-weight: 700;
         }
-
         .cta .partners-footer .logos {
             font-size: 1.3rem;
             font-weight: 700;
             color: var(--white);
             margin-top: 1rem;
         }
-
         /* Contact */
         .contact {
             background: var(--yellow);
@@ -452,40 +386,32 @@
             text-align: center;
             padding: 2rem;
         }
-
         .contact h3 {
             font-size: 1.2rem;
             font-weight: 700;
             margin-bottom: 0.5rem;
         }
-
         .contact p {
             font-size: 0.95rem;
         }
-
         .contact a {
             color: var(--black);
             font-weight: 600;
         }
-
         /* Responsive */
         @media (max-width: 768px) {
             .hero .logo {
                 font-size: 3rem;
             }
-
             .hero .date {
                 font-size: 2rem;
             }
-
             .info-strip {
                 grid-template-columns: 1fr;
             }
-
             .why-grid {
                 grid-template-columns: 1fr;
             }
-
             .pricing-table {
                 font-size: 0.9rem;
             }
@@ -509,7 +435,6 @@
             </div>
         </div>
     </section>
-
     <!-- Info Strip -->
     <div class="info-strip">
         <div class="info-item">
@@ -530,22 +455,20 @@
             <p>Thursday 03 Sept</p>
         </div>
     </div>
-
     <!-- About Section -->
     <section class="about">
         <div class="container">
             <div class="wharf-logo">RUN THE<br>WHARF</div>
             <p><span class="highlight-pink">Log off and line up</span> on Sept 3rd for <span class="highlight">Run The Wharf</span>, Canary Wharf's 5K Challenge and after-work social set in the iconic heart of Canary Wharf.</p>
             <p>A premium running and social event brought to you by <strong>London Marathon Events</strong>, <strong>Canary Wharf Group</strong>, and <strong>Friday Night Lights</strong> on the roads and parks of the Wharf.</p>
-            <p>A seasoned racer aiming for a personal best or just here for the networking and social, the inaugural event will deliver the most unique city run and corporate social London has ever seen.</p>
-            <p>You'll be running through the slick streets of Canary Wharf, past the glass towers, gardens and through the largest urban regeneration projects in Europe.</p>
+            <p>A seasoned racer aiming for a personal best or just here for the networking and social, this event will deliver the most unique city run and corporate social London has ever seen.</p>
+            <p>You'll be running through the slick streets of Canary Wharf, past the glass towers, gardens and waterways, through the largest urban regeneration project in Europe.</p>
             <p>Finish running and head to our music areas, bars, and plenty of food options and enjoy the curated social late into the evening.</p>
             <p><span class="highlight">Run The Wharf</span> is a run, a reset, and a reminder that there's more to the Wharf than work.</p>
             <br>
             <a href="https://www.letsdothis.com/gb/checkout/ticket?eventId=248572&occurrenceId=21111161678&utm_source=website&utm_medium=organic&utm_campaign=general-ticket-selection&utm_organiser_id=171180" class="btn btn-yellow" target="_blank">BOOK NOW</a>
         </div>
     </section>
-
     <!-- Why Section -->
     <section class="why">
         <div class="container">
@@ -570,7 +493,6 @@
             </div>
         </div>
     </section>
-
     <!-- What to Expect -->
     <section class="expect">
         <div class="container">
@@ -609,13 +531,12 @@
             </div>
         </div>
     </section>
-
     <!-- Pricing -->
     <section class="pricing">
         <div class="container">
             <h2 class="section-title">TICKET INFORMATION</h2>
             <p style="text-align: center; margin-bottom: 2rem;">Booking as a group? Sign up a team to receive your bespoke booking portal and enjoy seeing how you stack against the other teams at Run The Wharf!</p>
-            
+
             <table class="pricing-table">
                 <thead>
                     <tr>
@@ -646,53 +567,44 @@
                     </tr>
                 </tbody>
             </table>
-
             <p class="pricing-note">Corporate discounts scale with purchases.</p>
-
             <div class="benefits-box">
                 <h3>BENEFITS</h3>
                 <p>You will receive access to a bespoke booking portal with Let's Do This, a premier ticket booking platform for running events. Here you will be able to manage your participant details, teams, and allocate entries, all in one centralised place.</p>
             </div>
-
             <br>
             <div style="text-align: center;">
                 <a href="https://www.letsdothis.com/gb/checkout/ticket?eventId=248572&occurrenceId=21111161678&utm_source=website&utm_medium=organic&utm_campaign=general-ticket-selection&utm_organiser_id=171180" class="btn btn-yellow" target="_blank">BOOK NOW</a>
             </div>
         </div>
     </section>
-
     <!-- FAQ -->
     <section class="faq">
         <div class="container">
             <h2 class="section-title">FAQS</h2>
-            
+
             <div class="faq-item">
                 <h3>Bib Distribution</h3>
                 <p>Race numbers will be sent out in the week leading up to Run The Wharf to participants' address given in the booking flow. There will be a Customer Service set up within Canary Wharf during the event week to help with any queries.</p>
             </div>
-
             <div class="faq-item">
                 <h3>Portal Management</h3>
                 <p>Simply secure your entries and then invite your group participants and allow them to manage their own booking and sign up — minimising admin. Let's Do This will manage your Booking Portal and guide you through the booking process.</p>
             </div>
-
             <div class="faq-item">
                 <h3>Payment Solutions</h3>
                 <p>Tickets need to be paid for upfront by the Lead Booker. There is a minimum booking of two for corporate bookings.</p>
             </div>
-
             <div class="faq-item">
                 <h3>Event Information</h3>
                 <p>Event Information emails will arrive in the weeks leading up to Run The Wharf. If you have any questions in the meantime please reach out to team@fridaynightlights.run</p>
             </div>
-
             <div class="faq-item">
                 <h3>Team Management</h3>
                 <p>Within the Booking Portal you will have the choice between one team for the whole booking or splitting your booking into separate mini-teams. There is no limit on how many people can go into a team.</p>
             </div>
         </div>
     </section>
-
     <!-- CTA -->
     <section class="cta">
         <div class="container">
@@ -704,7 +616,6 @@
             </div>
         </div>
     </section>
-
     <!-- Contact -->
     <section class="contact">
         <h3>GET IN TOUCH</h3>
